@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyVPN</string>
+    <string name="app_subtitle">WireGuard Android Client</string>
+
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_disconnecting">Disconnecting…</string>
+
+    <string name="subtitle_disconnected">Your traffic is not routed through the VPN</string>
+    <string name="subtitle_connecting">Starting WireGuard tunnel…</string>
+    <string name="subtitle_connected">Encrypted tunnel is active</string>
+    <string name="subtitle_disconnecting">Stopping WireGuard tunnel…</string>
+
+    <string name="btn_connect">Connect</string>
+    <string name="btn_disconnect">Disconnect</string>
+    <string name="btn_connecting">Connecting…</string>
+    <string name="btn_disconnecting">Disconnecting…</string>
+
+    <string name="conf_section_label">CONFIG FILE</string>
+    <string name="conf_import_btn">Import .conf</string>
+    <string name="conf_none">No file imported</string>
+    <string name="conf_none_hint">Tap Import .conf to load your WireGuard profile</string>
+    <string name="conf_stored_privately">Stored privately on this device only</string>
+
+    <string name="apps_section_label">APPS USING VPN</string>
+    <string name="apps_choose_btn">Choose apps</string>
+    <string name="apps_all">All apps</string>
+    <plurals name="apps_selected_count">
+        <item quantity="zero">No apps selected</item>
+        <item quantity="one">%d selected app</item>
+        <item quantity="other">%d selected apps</item>
+    </plurals>
+
+    <string name="choose_apps_title">Choose Apps</string>
+    <string name="mode_all_apps">All apps use VPN</string>
+    <string name="mode_selected_apps">Only selected apps use VPN</string>
+    <string name="search_apps_hint">Search installed apps…</string>
+    <string name="btn_save">Save Selection</string>
+
+    <string name="footer_note">Powered by WireGuard  •  Keys stay in private storage</string>
+</resources>
