@@ -1,0 +1,18 @@
+# Never commit WireGuard configs or private keys
+*.conf
+*.key
+
+# Gradle & Android Studio local files
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+captures/
+
+# Built APKs & signing keys
+*.apk
+*.aab
+*.jks
+*.keystore
